@@ -1,0 +1,12 @@
+{
+    "model": "openai/clip-vit-base-patch32",
+    "version": "v2_descriptive",
+    "prompts": {
+        "Acral Lentiginous Melanoma": "A clinical photograph of a fingernail with a dark brown or black pigmented streak beneath the nail.",
+        "Healthy Nail": "A clinical photograph of a healthy fingernail with a smooth, normal pink nail plate.",
+        "Onychogryphosis": "A clinical photograph of an extremely thickened, curved, yellowish, claw-like nail.",
+        "Blue Finger": "A clinical photograph of a finger with bluish or purplish discoloration of the skin and nail.",
+        "Clubbing": "A clinical photograph of fingernail clubbing, showing enlarged fingertips and increased nail curvature.",
+        "Pitting": "A clinical photograph of a fingernail with multiple small pits or depressions on the nail surface."
+    }
+}

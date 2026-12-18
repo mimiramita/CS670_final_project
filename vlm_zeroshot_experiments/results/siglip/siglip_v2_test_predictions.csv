@@ -1,0 +1,577 @@
+path,label,predicted_class,correct
+train/Onychogryphosis/Screenshot-2021-11-22-020018_png.rf.cc070e9f95ca574cef660940a6be89ad.jpg,Onychogryphosis,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-19-015739_png.rf.8026fb8dabb40d6be846369edfb19c4f.jpg,Onychogryphosis,Onychogryphosis,True
+train/Onychogryphosis/Screen-Shot-2021-11-16-at-10-42-58-PM_png.rf.f33301b2457c5398efcf5bbf27681b58.jpg,Onychogryphosis,Onychogryphosis,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-01-38-PM_png.rf.788e6ef1c40c0fba79afad5dc88dd75a.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/pitting/89_JPG.rf.a7e857ea3d6cc588b3320d9e7f89df5c.jpg,pitting,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-15-11-AM_png.rf.b9d2e4c9d46b24a7fd792d82cb2b75bc.jpg,clubbing,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-03-26-AM_png.rf.d495ef9e60698c081ed277966398e522.jpg,clubbing,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-22-020004_png.rf.a463330d2d04fcd941a89773ad7e41c3.jpg,Onychogryphosis,Onychogryphosis,True
+train/Onychogryphosis/Screenshot-2021-11-22-021051_png.rf.7569aec07c9b4af50a67f35715dda1a3.jpg,Onychogryphosis,Blue Finger,False
+train/pitting/251_JPG.rf.48c4c67c35053f308d4c972fde788c50.jpg,pitting,Blue Finger,False
+train/blue_finger/Screen-Shot-2021-10-15-at-11-10-13-AM_png.rf.bef8259bdd3b9c60cf47440f0f271dfb.jpg,blue_finger,Blue Finger,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-13-08-PM_png.rf.1fa1159c398707fe7834880ce37d65f6.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/clubbing/Screen-Shot-2021-10-26-at-12-11-37-PM_png.rf.23c09cf5aeeb63e49ec4c1fef748f590.jpg,clubbing,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-09-59-PM_png.rf.1c6a1bd2cbb3d89a30fd2e7f31af107d.jpg,blue_finger,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-55-04-AM_png.rf.042cf77f894b5b2a9af7bf094bb89e41.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-29-56-PM_png.rf.5daeb6147364e4a25e6812e7e0b38ea4.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-13-16-PM_png.rf.e87e6b3b42c2bb13d3a83d4d400a5889.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-21-232633_png.rf.33d35283c9690a9853f09b78d3641d31.jpg,Onychogryphosis,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-030345_png.rf.43f54fef520e646a7d7a7cd6957418d7.jpg,Onychogryphosis,Onychogryphosis,True
+train/Onychogryphosis/Screenshot-2021-11-19-020108_png.rf.dd9b0058ac27431bff50c152584b55f7.jpg,Onychogryphosis,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-21-194050_png.rf.37be36b92f4eb499e76a7276d3f5e456.jpg,Onychogryphosis,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-2-13-55-AM_png.rf.74d032be161132ec420c951728451504.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Healthy_Nail/h111_png.rf.ebeeca767049de4f1ab0698fe11c4cd9.jpg,Healthy_Nail,Healthy Nail,True
+train/clubbing/Screen-Shot-2021-10-26-at-12-18-14-PM_png.rf.3dec1e99b6fa766af3a41d5083b83b16.jpg,clubbing,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-26-02-PM_png.rf.bf53966750be2dcf733d84487f188e90.jpg,blue_finger,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-005001_png.rf.94786c23e10a7867f5506917785fe29a.jpg,Onychogryphosis,Onychogryphosis,True
+train/Onychogryphosis/Screenshot-2021-11-19-011002_png.rf.3677113ef1c38d8c8e9fb62be5fa9852.jpg,Onychogryphosis,Blue Finger,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-24-05-AM_png.rf.82174d0c429df15d2700f7df0a1cc3f3.jpg,clubbing,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-10-55-PM_png.rf.0cca29b2e977cc1c016f633825b3bec5.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/Healthy_Nail/h58_png.rf.4fa3217d68dbf56a8e3fe4da5806f925.jpg,Healthy_Nail,Healthy Nail,True
+train/Healthy_Nail/h94_png.rf.28b247a7026c205d5fac12f94c9eb0d1.jpg,Healthy_Nail,Healthy Nail,True
+train/clubbing/Screen-Shot-2021-11-22-at-8-22-58-AM_png.rf.6c03e2b7cdd27078a979e7b944d933a5.jpg,clubbing,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-37-19-AM_png.rf.3008bc0d3e50fd65e840230f1367d67b.jpg,clubbing,Healthy Nail,False
+train/Healthy_Nail/h161_png.rf.edfd3c4123fcd7262eb94b254e1f1ee7.jpg,Healthy_Nail,Healthy Nail,True
+train/blue_finger/Screen-Shot-2021-11-22-at-9-22-07-PM_png.rf.4d30071c130d972080b3785c7c01561e.jpg,blue_finger,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-26-45-PM_png.rf.8bf2c580a12de7f991b427e2adae6510.jpg,blue_finger,Acral Lentiginous Melanoma,False
+train/blue_finger/Screen-Shot-2021-10-15-at-10-36-15-AM_png.rf.07fe9e00799550cf0f7834112b8b1a9d.jpg,blue_finger,Clubbing,False
+train/Onychogryphosis/Screenshot-2021-11-19-010627_png.rf.5892ff858fa151aadd0dbc4aefd17fab.jpg,Onychogryphosis,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-012709_png.rf.3e0b507aa418baca1bbce5f85276616f.jpg,Onychogryphosis,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-9-47-39-PM_png.rf.778597abc9fe21d4b451c4db6bac8f07.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-42-59-AM_png.rf.4fdfd01688e31debf8b884181b53aec2.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/pitting/59_JPG.rf.88f3c5a80b9adb532a6aff2bdd132c0a.jpg,pitting,Healthy Nail,False
+train/Healthy_Nail/h200_png.rf.13175718027e6970f4d6bf5219118ed2.jpg,Healthy_Nail,Healthy Nail,True
+train/pitting/238_JPG.rf.4d8483d735627e4e5876bf8a49011a54.jpg,pitting,Acral Lentiginous Melanoma,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-2-13-55-AM_png.rf.12855c446e666f1fd3c44c029a084bf6.jpg,Acral_Lentiginous_Melanoma,Clubbing,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-26-29-PM_png.rf.b4ad0e5b8c86c9bea3a46075a6f6542e.jpg,blue_finger,Healthy Nail,False
+train/pitting/63_JPG.rf.88ae502be667ef01a50f614312b01505.jpg,pitting,Acral Lentiginous Melanoma,False
+train/clubbing/Screen-Shot-2021-11-22-at-5-01-19-PM_png.rf.e02a35c16342386e578f067cbda6f88b.jpg,clubbing,Blue Finger,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-17-57-AM_png.rf.e6b17e960515d9be047b14b427123e01.jpg,clubbing,Blue Finger,False
+train/blue_finger/Screen-Shot-2021-10-15-at-9-30-55-AM_png.rf.b6e8276f01038e40c634a684f6efea01.jpg,blue_finger,Acral Lentiginous Melanoma,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-9-40-46-PM_png.rf.2e1013d70f25e45c83eaff8da9f72d2a.jpg,Acral_Lentiginous_Melanoma,Clubbing,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-6-57-44-PM_png.rf.13d81a139e11c6423597aacb47d252ad.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-2-13-48-AM_png.rf.a44d082129e6123b393a4eaeed433a80.jpg,Acral_Lentiginous_Melanoma,Clubbing,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-24-45-AM_png.rf.0cf23ca344639d3e905649630b60fee6.jpg,clubbing,Clubbing,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-10-23-58-PM_png.rf.77ba8bbc58eedc533bc58ff0424a2377.jpg,Acral_Lentiginous_Melanoma,Onychogryphosis,False
+train/blue_finger/Screen-Shot-2021-11-22-at-8-51-01-PM_png.rf.68d97cc811337faf3cbdbf2273a2b9ae.jpg,blue_finger,Blue Finger,True
+train/clubbing/Screen-Shot-2021-11-22-at-8-16-08-AM_png.rf.563c62bfb91c2241598fef7c97880904.jpg,clubbing,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-012914_png.rf.451b02c5a1f3b2589bd4caa4f3810779.jpg,Onychogryphosis,Onychogryphosis,True
+train/clubbing/Screen-Shot-2021-11-22-at-10-08-48-AM_png.rf.a35cb96c1b4932b38675baa4da6442c8.jpg,clubbing,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-2-31-01-AM_png.rf.c79d9af954af49792229ab72192bc767.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/pitting/197_JPG.rf.48117710a88fe2b0cf96f5bc9332f162.jpg,pitting,Blue Finger,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-00-17-AM_png.rf.ecc8dc4624dfa721a8e63b13f0b56adb.jpg,clubbing,Healthy Nail,False
+train/pitting/182_JPG.rf.4865053aad8d4ec521a348c4ff477824.jpg,pitting,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-14-31-PM_png.rf.ee98af0f5dd65c175a60174f820b42b1.jpg,Acral_Lentiginous_Melanoma,Onychogryphosis,False
+validation/clubbing/Screen-Shot-2021-10-26-at-12-09-28-PM_png.rf.1b2bfb63b6e848f2cb0257c23a2a356b.jpg,clubbing,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-21-230209_png.rf.4d120707698d2a656ee3d3fa85cb575e.jpg,Onychogryphosis,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-22-03-AM_png.rf.9fbe5eb225e298661096510dca547072.jpg,Acral_Lentiginous_Melanoma,Onychogryphosis,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-42-38-AM_png.rf.dc51b77f07779ba3d671bb93018f2baa.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/clubbing/Screen-Shot-2021-11-22-at-9-40-12-AM_png.rf.89e29de758e2e23dc344892f3c0afa81.jpg,clubbing,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-10-15-at-10-43-46-AM_png.rf.020015f536c0f6cd8b87421b50930bf2.jpg,blue_finger,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-10-07-PM_png.rf.ada79554aca0a8499888c1d6555d77f5.jpg,blue_finger,Onychogryphosis,False
+train/blue_finger/Screen-Shot-2021-10-15-at-10-43-46-AM_png.rf.f6e7ef3e2a91b5aa0dbfcd5290d756fb.jpg,blue_finger,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-33-50-AM_png.rf.8ba600ea3f21b4d6a83eebbd41763ee2.jpg,clubbing,Onychogryphosis,False
+train/Onychogryphosis/Screenshot-2021-11-19-013411_png.rf.398ec3402c075c01ec4ef9d2eaef6910.jpg,Onychogryphosis,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-11-14-PM_png.rf.7937a372dccc18a8206dc6f38b8e3fec.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-10-15-at-10-38-37-AM_png.rf.0070f2e5afc63e4dbe2ccf36a8992c91.jpg,blue_finger,Blue Finger,True
+train/Healthy_Nail/h183_png.rf.0913ad03f9e3335bd99d568cd6890fbc.jpg,Healthy_Nail,Acral Lentiginous Melanoma,False
+train/clubbing/Screen-Shot-2021-10-26-at-12-21-21-PM_png.rf.5bc4c20d78a21b39915912f6a18e5cea.jpg,clubbing,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-08-21-PM_png.rf.4487ec3bf9a8f2fbf1caec40fd3c9d1b.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Healthy_Nail/h260_png.rf.3dc359076d07fc4e618fff2f186f030f.jpg,Healthy_Nail,Healthy Nail,True
+train/Healthy_Nail/h220_png.rf.90f50aaad882dd8340f5d84f517b2cc7.jpg,Healthy_Nail,Pitting,False
+train/pitting/193_JPG.rf.1050b067538579a53ee4deef44c9e4b7.jpg,pitting,Healthy Nail,False
+train/pitting/35_JPG.rf.771b0daa3c0232a0bc3eac9dea27ae39.jpg,pitting,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-010724_png.rf.9f0b1e5a4be81bbab15603e209cdc017.jpg,Onychogryphosis,Blue Finger,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-46-38-AM_png.rf.f89f94aa322459b00f0e25132cdb1b6d.jpg,clubbing,Onychogryphosis,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-21-24-PM_png.rf.57da0a2546f506087332549025217121.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/pitting/135_JPG.rf.9df3f55d65600846feee4b283eac6d5a.jpg,pitting,Acral Lentiginous Melanoma,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-6-58-51-PM_png.rf.8588ece81a822f421b85e6ef95ea4f13.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/pitting/191_JPG.rf.2e550da841289c1e9987dd8aaae4bf63.jpg,pitting,Blue Finger,False
+train/Healthy_Nail/h270_png.rf.bf8b27a483b7a12f179ac401c7f4eb7b.jpg,Healthy_Nail,Healthy Nail,True
+train/Onychogryphosis/Screenshot-2021-11-19-030818_png.rf.08ae38dce4ce8798e0879d9b6eac8471.jpg,Onychogryphosis,Onychogryphosis,True
+train/clubbing/Screen-Shot-2021-11-22-at-10-09-18-AM_png.rf.69535a95aeb31a45b85b1257fe5a4cae.jpg,clubbing,Onychogryphosis,False
+train/pitting/175_jpg.rf.7eabce046b102ba4fcbd9a9146e2dca0.jpg,pitting,Blue Finger,False
+train/blue_finger/Screen-Shot-2021-10-15-at-10-38-37-AM_png.rf.db278dce2e507e7c5ea6bb019de05d71.jpg,blue_finger,Healthy Nail,False
+train/pitting/273_JPG.rf.b07ea37530876890afa4bf5cdede9c4c.jpg,pitting,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-36-14-AM_png.rf.0906f8af97f9b508baeb7ff9848f5989.jpg,clubbing,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-8-15-51-PM_png.rf.1af0403480df0fefa1690f770c7c2a1b.jpg,blue_finger,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-9-47-46-PM_png.rf.5767f23837819a3424406e0bcaca9c1e.jpg,blue_finger,Healthy Nail,False
+train/Healthy_Nail/h232_png.rf.12d122e6d592038cc3dd3baecf93057a.jpg,Healthy_Nail,Healthy Nail,True
+train/clubbing/Screen-Shot-2021-11-22-at-8-44-48-AM_png.rf.8adf6b641f62a058391ba68466e29434.jpg,clubbing,Healthy Nail,False
+train/pitting/306_jpg.rf.6f3ab6cc1fdd98ff23abfed84ded1dec.jpg,pitting,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-10-14-35-PM_png.rf.619c358f717a7871c0ace910f37a7660.jpg,clubbing,Healthy Nail,False
+train/pitting/139_jpg.rf.cfbb2c717214ef727d1e9df7e8d4f195.jpg,pitting,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-24-20-AM_png.rf.432c4a419f7f390bf55df0138ac85af9.jpg,clubbing,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-21-193041_png.rf.e477f46552c85bec01228e2092fff063.jpg,Onychogryphosis,Onychogryphosis,True
+train/Onychogryphosis/Screenshot-2021-11-19-021128_png.rf.9e1aa2a3ad7acd538f29a94eab238305.jpg,Onychogryphosis,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-58-05-AM_png.rf.74dcf1ff3b7a690ff0ba344af38415bf.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/pitting/52_JPG.rf.19ad0afda1822cfe4ca09794a0bad9ac.jpg,pitting,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-022714_png.rf.5171b87646134baa4305de15e36cbd2e.jpg,Onychogryphosis,Onychogryphosis,True
+train/clubbing/Screen-Shot-2021-11-22-at-10-08-26-AM_png.rf.992852a9de4863cbb6c6bb2fc8ef7925.jpg,clubbing,Blue Finger,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-24-37-AM_png.rf.8e9dc6ccf7787a1caf7b18e2d31372b3.jpg,clubbing,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-22-013713_png.rf.242954e9e224cdaab4b05f61aba8d9e1.jpg,Onychogryphosis,Onychogryphosis,True
+train/Healthy_Nail/h287_png.rf.13ce89991698acbba2b72de1a24c1f21.jpg,Healthy_Nail,Healthy Nail,True
+train/Onychogryphosis/Screenshot-2021-11-19-010215_png.rf.92a34bd70a355709199a94f939490de6.jpg,Onychogryphosis,Onychogryphosis,True
+train/pitting/68_JPG.rf.6e5d511a034d29e957521853eb7ac0d1.jpg,pitting,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-22-020004_png.rf.4b8b4a3188004ab8c65f6bf79107f0a1.jpg,Onychogryphosis,Healthy Nail,False
+train/blue_finger/3537c880a6f711e688859b4b6be08695-Fig_3A_red-purple_discoloration_JPG.rf.9c6f3181cc588acd8bad259f00e3cab3.jpg,blue_finger,Acral Lentiginous Melanoma,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-12-51-AM_png.rf.0a54eac2bc2ca91fd855075b1596320b.jpg,clubbing,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-19-021939_png.rf.a831202aa97a86131fc98799aa141d5d.jpg,Onychogryphosis,Clubbing,False
+train/pitting/306_jpg.rf.bd77586386e09f91d3c4728564f5deaa.jpg,pitting,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-10-07-PM_png.rf.15ea6de8993357568365d6c4430f3c9a.jpg,blue_finger,Acral Lentiginous Melanoma,False
+train/pitting/66_jpg.rf.44626a3dae3f4adbea432c85b72aed52.jpg,pitting,Acral Lentiginous Melanoma,False
+train/Healthy_Nail/h61_png.rf.9991b929612f1c1295f496f4d4f9055f.jpg,Healthy_Nail,Healthy Nail,True
+train/clubbing/Screen-Shot-2021-10-26-at-11-10-43-AM_png.rf.eb7199e7920a9116f73616768170d6f2.jpg,clubbing,Onychogryphosis,False
+train/blue_finger/Screen-Shot-2021-11-22-at-9-06-56-PM_png.rf.36a82022f24ece9ea6ab485d77a6d183.jpg,blue_finger,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-01-17-PM_png.rf.27d29550d4afa598085df6e3a222f226.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/blue_finger/Screen-Shot-2021-11-22-at-4-49-53-PM_png.rf.f269cc724a0412f2f709e7fe2105b56a.jpg,blue_finger,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-10-15-at-10-39-17-AM_png.rf.3511fce5a257d00f145d61aba9123e8c.jpg,blue_finger,Clubbing,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-30-46-AM_png.rf.e5d73a644e36c3af7654ea619e259b2d.jpg,clubbing,Healthy Nail,False
+validation/pitting/108_JPG.rf.8dab79a581652b65c98389790e2f67e5.jpg,pitting,Blue Finger,False
+train/pitting/283_JPG.rf.41d5680f45c8cd1b3aaaf76599d9d428.jpg,pitting,Healthy Nail,False
+train/pitting/238_JPG.rf.adc3d140dc01e596f8d702c2feae7aae.jpg,pitting,Acral Lentiginous Melanoma,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-54-05-AM_png.rf.5c154d07e003ccf307cfe0ab25b53eae.jpg,clubbing,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-9-48-12-PM_png.rf.053a264251be1a0ec09ec9bfc2afbe6f.jpg,blue_finger,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-59-50-AM_png.rf.998e67d646f1e08573d6de0a32fee8e8.jpg,clubbing,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-21-164053_png.rf.907ca5efe3fd6dc0174975c7438f2b90.jpg,Onychogryphosis,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-14-39-PM_png.rf.7ffbb2f19dc7d79e9868393f7baa6b6d.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-08-26-PM_png.rf.5f82c4749b34db20407b5665a56aec2c.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-46-05-AM_png.rf.2ffbb36e8b5b8cb2e68e3fa09ed49777.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-4-57-51-PM_png.rf.d1a6fe9f251911fc2a5fe4cb1b75e848.jpg,blue_finger,Blue Finger,True
+train/clubbing/Screen-Shot-2021-11-22-at-10-08-58-AM_png.rf.891a59a684e4aa130584feb57c36844f.jpg,clubbing,Acral Lentiginous Melanoma,False
+train/Onychogryphosis/Screenshot-2021-11-19-004044_png.rf.9564483864669561eddd8bcc63418d10.jpg,Onychogryphosis,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-2-12-47-AM_png.rf.af605b32b8c090599dc185f4aac29390.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-44-27-AM_png.rf.d8ccf288843cdfe8945ba81bc99ee196.jpg,clubbing,Onychogryphosis,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-20-56-PM_png.rf.f6dbbfc303593bdac065e721d18eb5cc.jpg,Acral_Lentiginous_Melanoma,Onychogryphosis,False
+train/Onychogryphosis/Screenshot-2021-11-19-012324_png.rf.4595a67d99d4654007ffd25e96450045.jpg,Onychogryphosis,Blue Finger,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-27-22-PM_png.rf.5d0d94967de6ec88184d00d361245754.jpg,blue_finger,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-10-08-34-AM_png.rf.c094ff5e546ae54610129e79ea6867b7.jpg,clubbing,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-21-231246_png.rf.a2418666a09de68053ace49417260fb9.jpg,Onychogryphosis,Blue Finger,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-01-22-AM_png.rf.e8e4b23f548ee0aeb54d37fa1ec24efe.jpg,clubbing,Healthy Nail,False
+validation/Healthy_Nail/h33_png.rf.c731aa01b059058e8fa6c0b62238c493.jpg,Healthy_Nail,Healthy Nail,True
+train/pitting/236_jpg.rf.175aa87e91db30ae9e729392ddb794ec.jpg,pitting,Healthy Nail,False
+train/Healthy_Nail/h279_png.rf.027bd495aee5613783a74fded98bea91.jpg,Healthy_Nail,Pitting,False
+train/pitting/36_JPG.rf.e4d2c9ab6bac2d84db3beaf02384f973.jpg,pitting,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-28-27-AM_png.rf.85faa6a524c15f1e43fc8d2c3c09d36b.jpg,clubbing,Healthy Nail,False
+train/Onychogryphosis/Screen-Shot-2021-11-16-at-10-36-05-PM_png.rf.5faeeda91ad9a1b7bfa3cbdfbf8ae79b.jpg,Onychogryphosis,Onychogryphosis,True
+train/blue_finger/Screen-Shot-2021-11-22-at-9-46-05-PM_png.rf.13a0a4edd6a71541b44ff9c5c285767d.jpg,blue_finger,Blue Finger,True
+train/pitting/170_jpg.rf.787c50c3da5159db6f777eed1e32bc61.jpg,pitting,Onychogryphosis,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-19-36-PM_png.rf.ee6037e066bf850e4ad8a8846ac65e8f.jpg,Acral_Lentiginous_Melanoma,Onychogryphosis,False
+train/Onychogryphosis/Screenshot-2021-11-19-021309_png.rf.57d45b543b4e38fb2d569e1291ab0f9d.jpg,Onychogryphosis,Onychogryphosis,True
+train/Onychogryphosis/Screenshot-2021-11-19-012324_png.rf.ec92582666d08b9c889b4fc01a9d993f.jpg,Onychogryphosis,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-12-45-12-AM_png.rf.b3020cf32342a0de980ba2b3efdcf5e5.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-10-28-12-PM_png.rf.cf99e9430d96231332dd00b57b236c02.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-010837_png.rf.b461179c34cf0a18448416e10847d8ba.jpg,Onychogryphosis,Blue Finger,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-37-42-AM_png.rf.1a5217219d03a4a92bdf8d97845ffc29.jpg,clubbing,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-10-09-58-PM_png.rf.ed3e4c485a4cb3f6af073a31b1ce112e.jpg,blue_finger,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-10-15-at-10-36-41-AM_png.rf.ead8fc33ed8772a6c1493ae9e7109253.jpg,blue_finger,Blue Finger,True
+train/clubbing/Screen-Shot-2021-10-26-at-10-55-32-AM_png.rf.0840a231643150725432dabc8d30e8cc.jpg,clubbing,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-10-30-41-PM_png.rf.a97e3d81c76e60862e65f8b657db5c3e.jpg,Acral_Lentiginous_Melanoma,Clubbing,False
+train/Acral_Lentiginous_Melanoma/4229e494114681c808066e262f2f82ad1c89676d_jpg.rf.c06c1d1f4666c86b4d9c077d67cf65d6.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-10-26-at-11-04-45-AM_png.rf.4859ff2352ee7ca1f2aa631d8dbdb3da.jpg,clubbing,Healthy Nail,False
+train/Onychogryphosis/images--8Aa9e2_jpeg.rf.c1e5e7182fd50d97602c4ff7b86de3ea.jpg,Onychogryphosis,Onychogryphosis,True
+train/Healthy_Nail/h141_png.rf.346abfd529845353266b5e9370558e8d.jpg,Healthy_Nail,Healthy Nail,True
+train/Onychogryphosis/Screenshot-2021-11-19-010255_png.rf.6947260b4b3b7ef406856e398f7137a4.jpg,Onychogryphosis,Onychogryphosis,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-00-58-PM_png.rf.0940a8d6aee158fa8ae4320a6ec3f2f5.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/pitting/265_jpg.rf.d2ae9c48bc4375dc04b662a9685143e4.jpg,pitting,Onychogryphosis,False
+train/blue_finger/Screen-Shot-2021-11-22-at-9-08-36-PM_png.rf.a528a8c595c5b7986856d6129ea42d3c.jpg,blue_finger,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-9-48-08-PM_png.rf.b8d10c7bcecb25a76368119160145050.jpg,blue_finger,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-10-26-at-10-55-54-AM_png.rf.25522b8222cb25130a1aff894956faac.jpg,clubbing,Blue Finger,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-06-33-PM_png.rf.a6ffd33551d7738fd2a05e5ebe6a1de5.jpg,blue_finger,Healthy Nail,False
+train/pitting/318_JPG.rf.c0173ec94d0de1ff51a674fa12baaa1a.jpg,pitting,Healthy Nail,False
+train/pitting/293_JPG.rf.f3f2bfeaebb7572103b05be7d40708dc.jpg,pitting,Healthy Nail,False
+train/pitting/50_JPG.rf.e0ba358b4003b7242e5e2818cc1e649a.jpg,pitting,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-10-25-02-PM_png.rf.787055924f2b6480dea89f2588fb3b37.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-10-06-46-AM_png.rf.1096897820083b62d277d8a05b2c1f1f.jpg,clubbing,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-22-020526_png.rf.6395c5a1501123d3f772ebaf48fd223f.jpg,Onychogryphosis,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-56-53-AM_png.rf.13e734ae3291f05e68eb02889424a436.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-38-57-AM_png.rf.b976b1f54cf785e66974724e4e4585fa.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-10-15-at-11-11-25-AM_png.rf.e2472a5d8eee70b2b3051b971684bbf2.jpg,blue_finger,Acral Lentiginous Melanoma,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-37-30-AM_png.rf.a2e10c0999f5acfb68972569240c3d7e.jpg,clubbing,Clubbing,True
+train/clubbing/Screen-Shot-2021-11-22-at-10-04-13-AM_png.rf.3562a50510bd354ef11b00e371311238.jpg,clubbing,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-9-21-08-PM_png.rf.7629e9308b9daf87d7f382aed6484ffc.jpg,blue_finger,Blue Finger,True
+train/blue_finger/Screen-Shot-2021-11-22-at-5-22-06-PM_png.rf.38183b58151112d579c5710e33fb89a4.jpg,blue_finger,Clubbing,False
+train/pitting/56_JPG.rf.d6b262b70e48930c46cd7301d8dd7a6a.jpg,pitting,Pitting,True
+train/Healthy_Nail/h50_png.rf.57de926113e49f4d35dcea713fd75da9.jpg,Healthy_Nail,Healthy Nail,True
+train/clubbing/Screen-Shot-2021-11-22-at-8-07-43-AM_png.rf.f49993e3b3ffdde6240201f8b2d97b74.jpg,clubbing,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-10-15-at-10-51-25-AM_png.rf.a3d1d5f2dd4092e4490eb46d145115e6.jpg,blue_finger,Blue Finger,True
+train/clubbing/Screen-Shot-2021-11-22-at-8-36-14-AM_png.rf.b2f85325a47631100d1e829be317adda.jpg,clubbing,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-9-47-35-PM_png.rf.505a66d48d60cb030e85e72d119e7f37.jpg,blue_finger,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/1124-Subungual_Melanoma-642x361-slide3_jpg.rf.20c5952ae446e61a018ac2e98609f278.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+validation/pitting/124_JPG.rf.50d57fdbe05ba48917dd86dbd38e35e2.jpg,pitting,Blue Finger,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-27-36-PM_png.rf.7a6a624912158d8d9d9476d013fe2498.jpg,blue_finger,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-9-40-40-PM_png.rf.4f81e7421f562007071bed7301865fbf.jpg,Acral_Lentiginous_Melanoma,Pitting,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-18-11-AM_png.rf.85c6f566eddf29e4a77366e6b4c15b2b.jpg,clubbing,Blue Finger,False
+train/pitting/268_JPG.rf.3fb0f6a93730fb27ad780cbdb8382ed8.jpg,pitting,Healthy Nail,False
+train/pitting/166_jpg.rf.55c1aace0868bfab89bcd082d40663c0.jpg,pitting,Healthy Nail,False
+train/pitting/91_JPG.rf.b56309309c23729cfd2c81e73f627bc9.jpg,pitting,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-10-25-PM_png.rf.bb661bda71684d336949547a61e8199f.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/pitting/151_JPG.rf.8ee44e6dc45b3f372ad4bddc343c8ce3.jpg,pitting,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-2-26-44-AM_png.rf.7e362aed364a99d850d18e2a03d30ce7.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-031133_png.rf.d1d23eb3a9a951d681e46751c7d37327.jpg,Onychogryphosis,Onychogryphosis,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-13-54-PM_png.rf.d1cc1f97a72e2f85aad000ea1125818a.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/pitting/5_JPG.rf.d28647ea5bb64e4906c8465d44a445dc.jpg,pitting,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-011220_png.rf.4adbdec13d295e7a20505f5001e05139.jpg,Onychogryphosis,Acral Lentiginous Melanoma,False
+train/Onychogryphosis/Screenshot-2021-11-21-193604_png.rf.bb2ef6b49eed974828dda3c011b7399f.jpg,Onychogryphosis,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-10-09-58-PM_png.rf.f357adca933ff843d33f651fea90a597.jpg,blue_finger,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-29-20-PM_png.rf.47833fcf8eb8ada6b44777ebf328e0a4.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-10-04-18-AM_png.rf.9d44be746e35553c7b178b3b3e2cb255.jpg,clubbing,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-24-56-AM_png.rf.f4caf73c178f17cae1c74da4ac2c1b22.jpg,clubbing,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-8-19-18-PM_png.rf.5b65c72771d63f6ed8e08fa9d3dfab09.jpg,blue_finger,Healthy Nail,False
+train/pitting/204_JPG.rf.f04d4d025923aeb98c297f8ac9cef174.jpg,pitting,Pitting,True
+train/blue_finger/Screen-Shot-2021-11-22-at-9-46-24-PM_png.rf.f1a68de9eacbc4cd145b70e320ef0cc3.jpg,blue_finger,Blue Finger,True
+train/Healthy_Nail/h251_png.rf.f90e932f96280e47669a748a805ca65a.jpg,Healthy_Nail,Healthy Nail,True
+train/clubbing/Screen-Shot-2021-11-22-at-9-07-34-AM_png.rf.f835a2dc26738ccbe9298fe3c4e4ffe3.jpg,clubbing,Healthy Nail,False
+train/pitting/272_jpg.rf.cfc92e83f033e5aaa1c749c21d380b76.jpg,pitting,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-9-07-19-PM_png.rf.36ffc481f0ba738038dcfe2741fe5940.jpg,blue_finger,Blue Finger,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-2-28-45-AM_png.rf.54104b9f68be3260a342bdf36ceb3ab6.jpg,Acral_Lentiginous_Melanoma,Onychogryphosis,False
+train/pitting/138_JPG.rf.343a765ce45a0f4c3cbb51d639cdaf96.jpg,pitting,Onychogryphosis,False
+train/pitting/35_JPG.rf.5db35122afc917faf80e5db480912c5f.jpg,pitting,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-21-170429_png.rf.df0014b044364fa199d751a691f865e2.jpg,Onychogryphosis,Onychogryphosis,True
+train/pitting/220_JPG.rf.79cdc4c45e68afed0c6d3fce5ca4c877.jpg,pitting,Onychogryphosis,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-2-11-28-AM_png.rf.4f85e25587861686717e5da077d2c3c6.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/pitting/309_JPG.rf.e8d1fa1245f2697375205f0fd1d4919d.jpg,pitting,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-4-57-31-PM_png.rf.fb3f46396a157401c25ce607e8ea475b.jpg,blue_finger,Blue Finger,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-12-56-31-AM_png.rf.476b10bc6fc9e62338710c883d7de4c1.jpg,Acral_Lentiginous_Melanoma,Clubbing,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-2-28-32-AM_png.rf.70c6069a51327470f33475c8c021a610.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-56-09-AM_png.rf.353c99bb4a0569ff859a449ceedc8ec4.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-07-35-PM_png.rf.50e1cab9355055ca8d0564ff42f9d7fd.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-015046_png.rf.1e7c6a3e717c133d884592a38c65c3b9.jpg,Onychogryphosis,Healthy Nail,False
+train/Healthy_Nail/h58_png.rf.54eb6d3ba2631938b145b467aa3aa4a3.jpg,Healthy_Nail,Pitting,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-48-07-AM_png.rf.3e12aa7647ba18859dfc3ef7e9f32f55.jpg,clubbing,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-22-015012_png.rf.c797b3062fdfc3ee98d67ce555a1aae6.jpg,Onychogryphosis,Blue Finger,False
+train/pitting/7_JPG.rf.78589204be0bdf18b31f66b98d14dae2.jpg,pitting,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-2-11-28-AM_png.rf.2196b737c3e2e387b824e8ff30fbf610.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-21-231740_png.rf.eae9fc21f8a3a1c5449bfdf5b3202809.jpg,Onychogryphosis,Healthy Nail,False
+train/Healthy_Nail/h71_png.rf.04f738cd92eb9e66495d71a6f42653bf.jpg,Healthy_Nail,Healthy Nail,True
+train/clubbing/Screen-Shot-2021-10-26-at-12-19-15-PM_png.rf.e55d45bb9d9538cde6996880a5972f98.jpg,clubbing,Blue Finger,False
+train/pitting/227_JPG.rf.6177403cabb6a7e7ced7c1ff66691e48.jpg,pitting,Blue Finger,False
+train/clubbing/Screen-Shot-2021-11-22-at-10-09-14-AM_png.rf.b34027fd03440771ddfa1bb721b55345.jpg,clubbing,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-00-48-PM_png.rf.3195c3538670c7b8d81f685e1766a643.jpg,Acral_Lentiginous_Melanoma,Onychogryphosis,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-9-40-46-PM_png.rf.cfffaa71d54bbb60ba8b3057067eb424.jpg,Acral_Lentiginous_Melanoma,Clubbing,False
+train/Onychogryphosis/Screenshot-2021-11-19-021939_png.rf.7c2b591e181d9dfe73c671c01ee5ad0e.jpg,Onychogryphosis,Onychogryphosis,True
+train/Onychogryphosis/images--7hiLgj_jpeg.rf.07badc72cc0a18d2ce89778c0eb02028.jpg,Onychogryphosis,Blue Finger,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-27-56-AM_png.rf.7a117b1f1fb62cac3ebdd83847c0d153.jpg,clubbing,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-10-43-02-PM_png.rf.897816ebde8686cf71a68f81ede21a62.jpg,Acral_Lentiginous_Melanoma,Clubbing,False
+train/clubbing/Screen-Shot-2021-11-22-at-10-03-21-AM_png.rf.a843ff31b65b656319d77413f3c3e768.jpg,clubbing,Acral Lentiginous Melanoma,False
+train/pitting/272_jpg.rf.70a63e08bc17a69600c13dce11760900.jpg,pitting,Blue Finger,False
+validation/Onychogryphosis/Screen-Shot-2021-11-16-at-10-39-52-PM_png.rf.7b51706dfce11ca4bc62a6b79ef1d3e5.jpg,Onychogryphosis,Blue Finger,False
+validation/Acral_Lentiginous_Melanoma/RB-Tiny-Red-Lines_jpg.rf.680472f52d5adf5a1d4193be5b7e4b30.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-22-015259_png.rf.0c3a2baa748f2cc91ddeaccb86aa46c7.jpg,Onychogryphosis,Onychogryphosis,True
+train/clubbing/Screen-Shot-2021-11-22-at-9-12-51-AM_png.rf.2bc90c68b6784090b5a2bba85c84a242.jpg,clubbing,Healthy Nail,False
+validation/pitting/126_JPG.rf.8e3c38017672c29a316b3884721fa786.jpg,pitting,Acral Lentiginous Melanoma,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-2-27-33-AM_png.rf.7844aaced29932babacddc8296cab76e.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/Onychogryphosis/Screenshot-2021-11-21-174132_png.rf.1d3637f39370b61650ff3cd30c7d963d.jpg,Onychogryphosis,Acral Lentiginous Melanoma,False
+train/clubbing/Screen-Shot-2021-11-22-at-10-07-14-AM_png.rf.75cef8d8d6c6678145902e53ea62e19f.jpg,clubbing,Blue Finger,False
+train/pitting/167_jpg.rf.b56f36ab013137008e4ac4215924918c.jpg,pitting,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-19-58-PM_png.rf.1a3c285464fe6c0b72d14e2202e8d85c.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-12-39-46-AM_png.rf.e07dc89ff981fc78e3d4b8c476b45228.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Healthy_Nail/h8_png.rf.18cf8f42edd727f5773d16367ea90206.jpg,Healthy_Nail,Healthy Nail,True
+train/clubbing/Screen-Shot-2021-11-22-at-9-24-05-AM_png.rf.f2995c3f305ac8dd90a1248dbe331508.jpg,clubbing,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-17-19-AM_png.rf.a20088ebdcdd64fc78fe26f2090b1802.jpg,clubbing,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-9-40-40-PM_png.rf.5e155cd58fcbc02cfc07ab87fb4870a6.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-22-020439_png.rf.3aa890c70c4e5a00bf4d3a0fa1bdcd7c.jpg,Onychogryphosis,Onychogryphosis,True
+train/Healthy_Nail/h30_png.rf.d024b6b6f73a9a4c7d5e3b6037195d6d.jpg,Healthy_Nail,Healthy Nail,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-9-40-24-PM_png.rf.2e583a7fc84f93371b442de3084d0dec.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/pitting/90_JPG.rf.90cf05e9e3aa99b43e842cbddc2fcacc.jpg,pitting,Healthy Nail,False
+train/Healthy_Nail/h198_png.rf.4b0dc37f37a55cb453d7cab97297d74d.jpg,Healthy_Nail,Healthy Nail,True
+train/Onychogryphosis/Screenshot-2021-11-19-021309_png.rf.1ec0b8ebca6a7f45c7e0512a2f56ee6f.jpg,Onychogryphosis,Acral Lentiginous Melanoma,False
+train/blue_finger/Screen-Shot-2021-10-15-at-10-36-15-AM_png.rf.4dc9d4e3de78f1e786a5620c9e491a25.jpg,blue_finger,Healthy Nail,False
+train/Onychogryphosis/Screen-Shot-2021-11-16-at-10-48-11-PM_png.rf.abd73819a9aa24e0dcccad6987eeb09a.jpg,Onychogryphosis,Onychogryphosis,True
+train/blue_finger/Screen-Shot-2021-10-15-at-9-31-06-AM_png.rf.0c1f8e2620181d26281be1dae5767134.jpg,blue_finger,Blue Finger,True
+train/pitting/9_JPG.rf.874798f3e0533bd9bfed669c294bfd2e.jpg,pitting,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-38-40-AM_png.rf.35ae689c653c3f7734c0e156f7ff4c8e.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/Healthy_Nail/h175_png.rf.f8e029cd77f6bd4fb36dbcfafd845975.jpg,Healthy_Nail,Pitting,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-27-14-PM_png.rf.80ded82ebb475a2687e76e30a3ac3b5b.jpg,blue_finger,Healthy Nail,False
+train/Healthy_Nail/h45_png.rf.ab5e1ddce36707185521a8c2686ffdc5.jpg,Healthy_Nail,Healthy Nail,True
+train/clubbing/Screen-Shot-2021-11-22-at-9-03-18-AM_png.rf.ebb07d5cd08f7ebc483c760990e8c0a5.jpg,clubbing,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-21-170250_png.rf.9d71cae88487ac21dc53b7ba7437d680.jpg,Onychogryphosis,Onychogryphosis,True
+train/pitting/223_JPG.rf.be844140328cb31f01a0bf604c9e78b2.jpg,pitting,Pitting,True
+train/Healthy_Nail/h184_png.rf.84c32ebbc134638d6fb6a2ce6b36dd43.jpg,Healthy_Nail,Healthy Nail,True
+train/pitting/176_JPG.rf.3242ec8727ad2be42d4273ab9aba9fd2.jpg,pitting,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-21-165411_png.rf.e1b85cfa69597e38a559c90a7b627efa.jpg,Onychogryphosis,Blue Finger,False
+train/pitting/25_JPG.rf.b6c47482831efb277500b134685677e6.jpg,pitting,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-7-51-08-PM_png.rf.a05c7b1109335397c1f986b554699a4d.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/Onychogryphosis/Screenshot-2021-11-19-010454_png.rf.b918ee588c1ce99dce715e64931b00a5.jpg,Onychogryphosis,Onychogryphosis,True
+train/clubbing/Screen-Shot-2021-11-22-at-9-09-32-AM_png.rf.7d3ad0324760dfd0277511e28c1f0845.jpg,clubbing,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-010537_png.rf.11f04159688dd9c1d58e5fb4c366af9c.jpg,Onychogryphosis,Onychogryphosis,True
+train/Healthy_Nail/h180_png.rf.b496b2324621bf7de58f06d2c6f7eaf6.jpg,Healthy_Nail,Healthy Nail,True
+train/blue_finger/Screen-Shot-2021-11-22-at-9-21-29-PM_png.rf.40e53d088645919548dd48db035fbe43.jpg,blue_finger,Onychogryphosis,False
+train/Onychogryphosis/Screenshot-2021-11-19-030651_png.rf.efe3e472487268ad031a88e47b1a0cf3.jpg,Onychogryphosis,Healthy Nail,False
+train/pitting/91_JPG.rf.ee848f39a582b7468022ea9062b51205.jpg,pitting,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-004418_png.rf.585ef7bee022f840eedf50e6697a8f36.jpg,Onychogryphosis,Onychogryphosis,True
+train/pitting/27_JPG.rf.c624cc83fa29d13bfb9a8de550308f4c.jpg,pitting,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-54-00-AM_png.rf.a1cb3285513e08923efd4ae8701c77ba.jpg,clubbing,Healthy Nail,False
+train/pitting/206_JPG.rf.0ca72ae7568163d06c10e1c40adbd6c5.jpg,pitting,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-010124_png.rf.d19ca9b7302d235c8e4681fd93a4d1d8.jpg,Onychogryphosis,Healthy Nail,False
+train/Healthy_Nail/h139_png.rf.d49706dd9198a3b97dbc61179887a4d6.jpg,Healthy_Nail,Healthy Nail,True
+train/clubbing/Screen-Shot-2021-11-22-at-9-07-34-AM_png.rf.7144f856a583b5e3ded44f0fe8064634.jpg,clubbing,Healthy Nail,False
+train/Onychogryphosis/images--7hiLgj_jpeg.rf.4a63d8e98e886280c30ebd1a33122a9d.jpg,Onychogryphosis,Blue Finger,False
+train/Onychogryphosis/Screen-Shot-2021-11-16-at-10-36-29-PM_png.rf.e5985913a680732ef801fc49a2cde9f2.jpg,Onychogryphosis,Blue Finger,False
+train/clubbing/Screen-Shot-2021-10-26-at-12-19-59-PM_png.rf.3a27b120a60e0ec6950ca6d53950dee2.jpg,clubbing,Onychogryphosis,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-28-27-AM_png.rf.35a80970c44edc05675627b97bff9fca.jpg,clubbing,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-27-51-AM_png.rf.f086868bb19f6b07c3221b30b8796f6a.jpg,clubbing,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-10-06-57-PM_png.rf.37ea9a70aed08c17111561f7ff997b58.jpg,blue_finger,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-4-55-25-PM_png.rf.c60c3ccf8f66f9161f6360b0b75bff71.jpg,clubbing,Blue Finger,False
+validation/clubbing/Screen-Shot-2021-10-26-at-11-11-50-AM_png.rf.b2d73c991f1ccea144f06be455b8a88e.jpg,clubbing,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-25-39-AM_png.rf.ef8da4dc57f8a179f082badeea8bb8e2.jpg,clubbing,Blue Finger,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-37-19-AM_png.rf.da125588bfef51e7361c1764f53b6d17.jpg,clubbing,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-46-16-AM_png.rf.050768ae403dd0fa6538c2f0efb8c23b.jpg,clubbing,Acral Lentiginous Melanoma,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-12-56-15-AM_png.rf.84e56de047f5feb0259b30e551628693.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-45-05-AM_png.rf.26f5a1679706a95788e7b57ee5e89647.jpg,clubbing,Onychogryphosis,False
+train/Healthy_Nail/h44_png.rf.5bac7734223249eb4a86d8ce0b85d37e.jpg,Healthy_Nail,Pitting,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-26-08-AM_png.rf.465d6a464857ec465b9ac7aef3b3f4f2.jpg,clubbing,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-17-45-PM_png.rf.4e961ed41504e15b9379f69e0142e801.jpg,Acral_Lentiginous_Melanoma,Onychogryphosis,False
+train/Healthy_Nail/h174_png.rf.c095281995d82f165c0a95227e62e282.jpg,Healthy_Nail,Healthy Nail,True
+train/clubbing/Screen-Shot-2021-11-22-at-10-08-54-AM_png.rf.58db074772c1c19fe21ba955fca0c1fa.jpg,clubbing,Onychogryphosis,False
+train/Onychogryphosis/Screenshot-2021-11-21-234823_png.rf.740c635182a797355a21246234e0e165.jpg,Onychogryphosis,Onychogryphosis,True
+train/pitting/217_JPG.rf.5410f1eff5eda1ff303d0eb4537173c4.jpg,pitting,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-010434_png.rf.ea693d0cbccdafbc627b9223c31e379c.jpg,Onychogryphosis,Onychogryphosis,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-12-56-31-AM_png.rf.dd7d7c0965ef0fc48d8b3d9fa0727d32.jpg,Acral_Lentiginous_Melanoma,Clubbing,False
+train/Healthy_Nail/h43_png.rf.f72020a819108f8cb3c030e350a598c9.jpg,Healthy_Nail,Healthy Nail,True
+train/blue_finger/Screen-Shot-2021-11-22-at-5-05-41-PM_png.rf.d66dc6eaa47882611fb807a638bd93ee.jpg,blue_finger,Acral Lentiginous Melanoma,False
+train/pitting/17_JPG.rf.98f366aa36c6c64c3c6eda6df2a01839.jpg,pitting,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-10-15-at-11-11-25-AM_png.rf.e71f3c9923a9c0976479cf7a61c1e3bf.jpg,blue_finger,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/CuvmX-dWIAAv_PX_jpeg.rf.9a978ed8ec6b5c63529dbdd6a13be611.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-21-172912_png.rf.af63b7d1afef994342d44e3cf4b47437.jpg,Onychogryphosis,Acral Lentiginous Melanoma,False
+train/pitting/149_JPG.rf.6115fa9ab7322a035bda51469282c880.jpg,pitting,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-10-09-28-PM_png.rf.492c16db531a69e5dd109057208e1300.jpg,blue_finger,Healthy Nail,False
+train/Healthy_Nail/h104_png.rf.a9d878a9da04641c85603d3e42c8360a.jpg,Healthy_Nail,Pitting,False
+train/pitting/243_jpg.rf.8bfdedf7f519567f3a947c35f6274825.jpg,pitting,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-45-38-AM_png.rf.674bf6816a1d55a365abf0af4f5de0c1.jpg,clubbing,Onychogryphosis,False
+train/Onychogryphosis/Screenshot-2021-11-19-010215_png.rf.5a31202fe47ef13fa48d36341f8bde88.jpg,Onychogryphosis,Onychogryphosis,True
+train/clubbing/Screen-Shot-2021-11-22-at-8-09-11-AM_png.rf.cd63c0aef976164a6aa9d87ec6fbeee7.jpg,clubbing,Blue Finger,False
+validation/Acral_Lentiginous_Melanoma/hutchinsons-nail-melanoma-Nameer-Al-Sudany_png.rf.0ac0ae87f994c75ff150cba6897a5e72.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/blue_finger/Screen-Shot-2021-11-22-at-9-14-59-PM_png.rf.76f068f0b26fc6f70a15f257a9ac93fd.jpg,blue_finger,Blue Finger,True
+train/Healthy_Nail/h32_png.rf.359367efa0a82fcebecb401b28687641.jpg,Healthy_Nail,Healthy Nail,True
+train/Onychogryphosis/Screenshot-2021-11-19-021039_png.rf.aa122a5491cefa3a3ff68f1256ffffab.jpg,Onychogryphosis,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-2-13-48-AM_png.rf.7a713b76894a6397aa8ef02b5f603c36.jpg,Acral_Lentiginous_Melanoma,Clubbing,False
+train/blue_finger/Screen-Shot-2021-10-15-at-11-10-13-AM_png.rf.f6837256b92b4414bc5bb1ee6f1ae872.jpg,blue_finger,Blue Finger,True
+train/pitting/194_JPG.rf.22303522aea827bb7a83402327be123a.jpg,pitting,Healthy Nail,False
+train/pitting/309_JPG.rf.4985a709f5e77f90039519e74350bd0f.jpg,pitting,Onychogryphosis,False
+train/Healthy_Nail/h68_png.rf.96bbb14eab5b7a57d29c989530ce9923.jpg,Healthy_Nail,Healthy Nail,True
+train/Onychogryphosis/Screenshot-2021-11-19-013107_png.rf.26310450597e39275b36ea7f79a799be.jpg,Onychogryphosis,Acral Lentiginous Melanoma,False
+train/Onychogryphosis/Screenshot-2021-11-19-010944_png.rf.fcdf2c5d26f9a355a5de7c811680c083.jpg,Onychogryphosis,Onychogryphosis,True
+train/pitting/193_JPG.rf.744032144cc47f608f0069c3f6280a76.jpg,pitting,Blue Finger,False
+train/pitting/293_JPG.rf.ae08bdf3dd6225428eef2b060b19c9d5.jpg,pitting,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-7-55-42-PM_png.rf.f3863158ab3f9b7456c63bc90df63f59.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/blue_finger/Screen-Shot-2021-11-22-at-9-07-07-PM_png.rf.37aad7959a09fc9a3b3875b5a9e3c34c.jpg,blue_finger,Blue Finger,True
+train/Healthy_Nail/h82_png.rf.fa3a523852b26d85a11351f7f5024d11.jpg,Healthy_Nail,Acral Lentiginous Melanoma,False
+train/blue_finger/Screen-Shot-2021-10-15-at-10-39-29-AM_png.rf.c55061cef102fdab5dcb7ecc681b98c1.jpg,blue_finger,Blue Finger,True
+train/clubbing/Screen-Shot-2021-11-22-at-8-46-06-AM_png.rf.c3fdaec4de03bbb8c5f6ac004838c6aa.jpg,clubbing,Acral Lentiginous Melanoma,False
+train/Healthy_Nail/h118_png.rf.923dc61b6027a6ac9b5645c1758b0cc7.jpg,Healthy_Nail,Healthy Nail,True
+train/clubbing/Screen-Shot-2021-11-22-at-9-44-03-AM_png.rf.9401cc63fb535352ac86210116e80ab8.jpg,clubbing,Onychogryphosis,False
+train/Onychogryphosis/Screenshot-2021-11-22-020439_png.rf.7b7e20bc20fa377ac82699c42df2df81.jpg,Onychogryphosis,Onychogryphosis,True
+train/clubbing/Screen-Shot-2021-11-22-at-9-24-56-AM_png.rf.dc8571aa44e695d1ab44effd37879c7d.jpg,clubbing,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-28-22-AM_png.rf.71818e1225bab4d82ebb3c2fffde4bd4.jpg,clubbing,Onychogryphosis,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-26-45-PM_png.rf.e4b25faa14eb7488d36c86bd7c44b305.jpg,blue_finger,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-11-00-AM_png.rf.d6806f460a348d8dcf03b35f40d12af7.jpg,clubbing,Onychogryphosis,False
+train/pitting/187_JPG.rf.8c80a5b2ad3a343cb7335b03a14049ea.jpg,pitting,Blue Finger,False
+train/blue_finger/Screen-Shot-2021-10-15-at-9-30-50-AM_png.rf.0eeec8e1e28fac5468861de0b4875829.jpg,blue_finger,Blue Finger,True
+train/clubbing/Screen-Shot-2021-11-22-at-8-44-54-AM_png.rf.83c5fdd06ea4b8242e8e77941de8de0e.jpg,clubbing,Onychogryphosis,False
+train/pitting/235_JPG.rf.61804fcdecfc67c1160427a55bbcc005.jpg,pitting,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-10-15-at-9-30-50-AM_png.rf.01a0b573ad637eb8c8e635e2af97687b.jpg,blue_finger,Acral Lentiginous Melanoma,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-24-28-AM_png.rf.646ce5615bd3fa4ca32501f3459b98f4.jpg,clubbing,Clubbing,True
+train/blue_finger/Screen-Shot-2021-11-22-at-5-23-38-PM_png.rf.01e1d9f47bebcf86d7616b943066af08.jpg,blue_finger,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-10-08-01-AM_png.rf.414277a0a7fdb8c7374ed6fe9a9c0d74.jpg,clubbing,Acral Lentiginous Melanoma,False
+train/Onychogryphosis/Screenshot-2021-11-21-165820_png.rf.5d424f5407705a95b7a1f5c7bfce8050.jpg,Onychogryphosis,Onychogryphosis,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-9-48-48-PM_png.rf.c6a65d36de5bd6331a2542708ea9df4b.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-6-58-26-PM_png.rf.78b42c8cf2d2d62451936631311b1bd5.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-06-00-PM_png.rf.8385f1d0fe91b9f590e39c3acc4378e3.jpg,blue_finger,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-25-44-PM_png.rf.73b993cbf96344d526979b2501698433.jpg,blue_finger,Healthy Nail,False
+train/pitting/251_JPG.rf.0d21198c91d51724b676862bf62321fe.jpg,pitting,Healthy Nail,False
+train/pitting/127_JPG.rf.8e4b2d61de934f2ca8bc127a5e889c93.jpg,pitting,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-17-45-PM_png.rf.cfc11a7bda850be0b92d371c2898d3ad.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-38-40-AM_png.rf.1ac3e3db64655a0b6cc6cefb4d9ebd62.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-011359_png.rf.b87804fc355df5fee5681d8b85ad5965.jpg,Onychogryphosis,Onychogryphosis,True
+train/pitting/210_JPG.rf.a60fa528afbbf6bf1b01e626d5e8c691.jpg,pitting,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-19-023312_png.rf.248a470a45078a77ba27501d5cd1e63c.jpg,Onychogryphosis,Blue Finger,False
+train/Healthy_Nail/h183_png.rf.29bfe60873ddb26daf1a08f04172d1fb.jpg,Healthy_Nail,Healthy Nail,True
+train/Onychogryphosis/Screenshot-2021-11-21-192850_png.rf.89d4e14aca5c1b5a10fb504c114e46dc.jpg,Onychogryphosis,Onychogryphosis,True
+train/Onychogryphosis/Screenshot-2021-11-22-015705_png.rf.338baf61daba5ba6d9080fa887b7c484.jpg,Onychogryphosis,Blue Finger,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-42-44-AM_png.rf.f8364687fb1e3c11823f0ed07093a502.jpg,clubbing,Blue Finger,False
+train/pitting/42_JPG.rf.f2972615668faac9416c0197d4bdc672.jpg,pitting,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-10-19-PM_png.rf.cbd1ea6045847d8dc5dbcc77046facf4.jpg,blue_finger,Healthy Nail,False
+train/pitting/90_JPG.rf.d07c77955e569fc092ebaee5d8a89aae.jpg,pitting,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-9-21-16-PM_png.rf.3d91d82844db3c62c756fcf83380dc86.jpg,blue_finger,Blue Finger,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-6-58-46-PM_png.rf.242f369d5b372c5fc416c980201f6bbb.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-21-174400_png.rf.3695e5a672f941460157c27ee64861ca.jpg,Onychogryphosis,Blue Finger,False
+train/blue_finger/Screen-Shot-2021-10-15-at-10-36-37-AM_png.rf.06f237bfd23271070895d3a22d742b18.jpg,blue_finger,Healthy Nail,False
+train/pitting/64_JPG.rf.8eb7070ef18a40896dd6c5f88b4b5cee.jpg,pitting,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-22-015259_png.rf.1d16f8a743673fba88fc4e297ad11b86.jpg,Onychogryphosis,Pitting,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-37-53-PM_png.rf.151e47104229715650edf3d2c616cd97.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-31-02-AM_png.rf.00e0ab7c16d8bdf06a936ffc5d3e85a4.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-023312_png.rf.cb72ff4c73b120d6cbb8b426d0018f6d.jpg,Onychogryphosis,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-27-44-AM_png.rf.186705f64f1791069d1d6fda9d81a3ce.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/Healthy_Nail/h160_png.rf.e2ec562dc82ec424d5df6a526273650e.jpg,Healthy_Nail,Healthy Nail,True
+validation/Acral_Lentiginous_Melanoma/images-2_jpeg.rf.910b53e8e95fd8ea08e1434c93b1c5b2.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-31-43-AM_png.rf.0a70fdec7eb2c55de414676b7e9ec329.jpg,clubbing,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-56-34-AM_png.rf.79104b458844b108cc2f373642b03e64.jpg,clubbing,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-19-005529_png.rf.e5ff76cad4cd63afb20387990142e46b.jpg,Onychogryphosis,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-2-17-25-AM_png.rf.8fe28dc2f1a4f9d7627e249727186336.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-8-15-47-PM_png.rf.41441eb32a11a4aa4fdbe12dfae48e5a.jpg,blue_finger,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-10-08-54-AM_png.rf.1d2da513dac8fd70a9616ee6a3b83ab8.jpg,clubbing,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-35-31-PM_png.rf.c7d089b54fed0d24c6903c02e5394310.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Healthy_Nail/h126_png.rf.fe389450428b17b72749de4debe2a368.jpg,Healthy_Nail,Healthy Nail,True
+train/Onychogryphosis/Screenshot-2021-11-21-192508_png.rf.2b6a1274b93661b09885882c1315847d.jpg,Onychogryphosis,Onychogryphosis,True
+train/blue_finger/Screen-Shot-2021-11-22-at-8-25-46-PM_png.rf.30ea5662db91ff960aec64c609a6a8d5.jpg,blue_finger,Blue Finger,True
+train/pitting/37_JPG.rf.192c2d6c4ef6ef0cb0b7a6a405665545.jpg,pitting,Blue Finger,False
+train/blue_finger/Screen-Shot-2021-11-22-at-9-52-28-PM_png.rf.5fbfb09ce288bf9a626d87bc6a112df1.jpg,blue_finger,Blue Finger,True
+train/clubbing/Screen-Shot-2021-11-22-at-9-45-35-AM_png.rf.6cf4d9b7df465dcb8ac3a05a093ebca1.jpg,clubbing,Blue Finger,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-27-22-PM_png.rf.ddf028f68cbeef3978069e3df0fb9e65.jpg,blue_finger,Blue Finger,True
+train/Onychogryphosis/Screenshot-2021-11-21-231800_png.rf.b1481cc52781757c4c9b39cc8dc1e446.jpg,Onychogryphosis,Onychogryphosis,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-27-44-AM_png.rf.7d335a64bfa341f5f6116e5b00d81beb.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-9-41-10-PM_png.rf.9edad097988ef199d93d31fc1ec35550.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-10-15-53-PM_png.rf.46650c535dcd1dae0120df2f37bf8cbe.jpg,clubbing,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-19-022255_png.rf.66aa41f8614fa9cdf519c9d7239576a0.jpg,Onychogryphosis,Onychogryphosis,True
+train/clubbing/Screen-Shot-2021-11-22-at-9-48-07-AM_png.rf.dd2e3e9db33ba933ff1f200956b411c5.jpg,clubbing,Blue Finger,False
+train/Healthy_Nail/h132_png.rf.f837aa21de478ec2bff354d8fb39afff.jpg,Healthy_Nail,Healthy Nail,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-33-18-AM_png.rf.e73cf3541e26ffc8c532db0304afb542.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/clubbing/Screen-Shot-2021-11-22-at-9-12-59-AM_png.rf.384a55fe26c1696f148823bb599cb758.jpg,clubbing,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-18-20-PM_png.rf.6d92bf144bc68a2a517d4e49c369ffd6.jpg,blue_finger,Acral Lentiginous Melanoma,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-11-17-PM_png.rf.466a3c2438e2b92c3ad377ac73a85da6.jpg,blue_finger,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-18-10-PM_png.rf.70377c454838b479672fe83c5def4e94.jpg,Acral_Lentiginous_Melanoma,Clubbing,False
+train/Healthy_Nail/h53_png.rf.a395cd41b3201ea7ddf73762e4f42903.jpg,Healthy_Nail,Healthy Nail,True
+train/Onychogryphosis/Screenshot-2021-11-21-163024_png.rf.eba15c2f88898834eb0d98ed57319dd7.jpg,Onychogryphosis,Onychogryphosis,True
+train/clubbing/Screen-Shot-2021-10-26-at-10-57-13-AM_png.rf.a1cd2b5901b7df1b86aef9e2fb035c4c.jpg,clubbing,Acral Lentiginous Melanoma,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-2-26-44-AM_png.rf.cb854a8246f48c1eee183f80f482afa1.jpg,Acral_Lentiginous_Melanoma,Clubbing,False
+train/blue_finger/Screen-Shot-2021-11-22-at-9-14-59-PM_png.rf.9754845a46f8dd808a596d4a33772990.jpg,blue_finger,Blue Finger,True
+train/blue_finger/Screen-Shot-2021-11-22-at-5-03-01-PM_png.rf.5a7a6f1d4a3731323942f3bd47425522.jpg,blue_finger,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-29-14-PM_png.rf.96fb8142058a66342b87b8d66400a16c.jpg,blue_finger,Clubbing,False
+train/Onychogryphosis/images--79BNfh_jpeg.rf.6f740a31cc8c8b0d0a10d8587ab75b62.jpg,Onychogryphosis,Onychogryphosis,True
+train/pitting/247_JPG.rf.819163fb6c1e870cd170a927ef66b72a.jpg,pitting,Healthy Nail,False
+train/Healthy_Nail/h7_png.rf.d3e5329860a2f1204ffcfa7f7b723337.jpg,Healthy_Nail,Healthy Nail,True
+train/Onychogryphosis/Screenshot-2021-11-19-005529_png.rf.d664d0555d54af5ddf1cfe8d21bf0702.jpg,Onychogryphosis,Onychogryphosis,True
+train/pitting/25_JPG.rf.88e9974981b12a95665b7267ff0a078f.jpg,pitting,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-010751_png.rf.473f756cacc344e3df9cdd969706b279.jpg,Onychogryphosis,Blue Finger,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-03-11-PM_png.rf.7ce4545c923eb10b2bd8215d89c18c0b.jpg,blue_finger,Acral Lentiginous Melanoma,False
+train/Onychogryphosis/Screenshot-2021-11-19-010444_png.rf.4dc7ca7f7249d5281e8ebe981c558c8e.jpg,Onychogryphosis,Onychogryphosis,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-12-56-04-AM_png.rf.38820238dd67401dd034f47057e9a613.jpg,Acral_Lentiginous_Melanoma,Clubbing,False
+train/Healthy_Nail/h141_png.rf.0510aaee32ef8560e7cc658e8cd53e83.jpg,Healthy_Nail,Acral Lentiginous Melanoma,False
+train/pitting/119_jpg.rf.8b99f606c9d97456821251f39b0de1a6.jpg,pitting,Onychogryphosis,False
+train/Onychogryphosis/Screenshot-2021-11-22-012937_png.rf.ce95fac1c193b3486e1e36f0d7d115a3.jpg,Onychogryphosis,Blue Finger,False
+train/pitting/74_JPG.rf.9e7e62d364ecb759e14ed32e2f9d2f59.jpg,pitting,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-26-59-PM_png.rf.3d83a31597c3eea022d92db406a40a34.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-24-56-AM_png.rf.837d0cd66450db6db982b907b46ce600.jpg,clubbing,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-44-13-AM_png.rf.20e21e16952e73b2aec67aa7ba0ad019.jpg,clubbing,Onychogryphosis,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-08-29-PM_png.rf.b0a4204c006232acc8aec2230a092cb8.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-54-57-AM_png.rf.28d1b22593c06e5dda8f58aac3c41d33.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-23-01-AM_png.rf.a5a42421d850e3437bb837ab5c762820.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-12-51-AM_png.rf.49f7c3abaceded834ab9337a3a63edc0.jpg,clubbing,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-19-015046_png.rf.75776fd7cbbb119c8787eeb64059545d.jpg,Onychogryphosis,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-9-05-44-PM_png.rf.e7dc8a7529828409c6abf084a909ab63.jpg,blue_finger,Blue Finger,True
+validation/Healthy_Nail/h27_png.rf.9b007d56afacd71d36f9bde6bc96de28.jpg,Healthy_Nail,Healthy Nail,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-28-31-PM_png.rf.71ef41731f06c37955a09ba297908ced.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/clubbing/Screen-Shot-2021-10-26-at-12-18-05-PM_png.rf.c44192826aa24181590b3dc3ee04f513.jpg,clubbing,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-10-26-at-10-56-25-AM_png.rf.78d32b2a773c4ee29f498d2bdc8c891b.jpg,clubbing,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-12-48-20-AM_png.rf.fdce9c929100b50f99cfd446caffa143.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-05-43-PM_png.rf.d2a0a8780d0baba489dd43395501bd74.jpg,blue_finger,Blue Finger,True
+train/pitting/65_JPG.rf.0115ec5ab2ddb2ed7afc5fcbd81a7b69.jpg,pitting,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-00-02-AM_png.rf.5a3703fd541c052f2e62b9407152a298.jpg,clubbing,Healthy Nail,False
+train/pitting/159_JPG.rf.75e8e7071a4ef28cf220571b9574f13a.jpg,pitting,Healthy Nail,False
+train/pitting/307_jpg.rf.b9a8a4f3e56096edda03c37770f3c425.jpg,pitting,Onychogryphosis,False
+train/pitting/63_JPG.rf.c7fc87b4fae1a2cf47c6d85ed72c4283.jpg,pitting,Acral Lentiginous Melanoma,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-10-25-02-PM_png.rf.093cc91ecba9025e707ec6fcf88ca128.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-5-01-12-PM_png.rf.f3dd030bb4700f6fc1d50126ef72d710.jpg,clubbing,Blue Finger,False
+train/Onychogryphosis/Screen-Shot-2021-11-16-at-10-23-59-PM_png.rf.007d72ae2853808ee06b8aa8a89534c1.jpg,Onychogryphosis,Onychogryphosis,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-2-27-56-AM_png.rf.c1e0af8818fe89b72124236344917e15.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/pitting/230_jpg.rf.25ab4a665db508eeaa05cb42a23a01b4.jpg,pitting,Healthy Nail,False
+train/pitting/289_jpg.rf.adaebf2016e6656aac1c829f0db8b7c8.jpg,pitting,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-10-15-at-11-11-16-AM_png.rf.abb7e53099b9167c9c3665332cd601ca.jpg,blue_finger,Acral Lentiginous Melanoma,False
+train/blue_finger/Screen-Shot-2021-10-15-at-10-38-28-AM_png.rf.4d8428e243af7ff56330dbe382c35d31.jpg,blue_finger,Blue Finger,True
+train/Onychogryphosis/Screenshot-2021-11-22-021607_png.rf.b3ab0b338cca119a33ad868185944ac6.jpg,Onychogryphosis,Onychogryphosis,True
+train/blue_finger/Screen-Shot-2021-11-22-at-9-52-22-PM_png.rf.b23cbd970380f38ba9248ff79feefbf7.jpg,blue_finger,Blue Finger,True
+train/Onychogryphosis/Screenshot-2021-11-21-234235_png.rf.cbf2e69da48486c57c0691f071a3cff0.jpg,Onychogryphosis,Onychogryphosis,True
+train/Onychogryphosis/Screenshot-2021-11-19-004044_png.rf.99da2c5a2a3158bfba085a39bb1c4de8.jpg,Onychogryphosis,Onychogryphosis,True
+train/clubbing/Screen-Shot-2021-11-22-at-8-16-08-AM_png.rf.1a63309e0dab955ad52e58f42822c1c1.jpg,clubbing,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-37-53-PM_png.rf.7140de0f26a07f006fd2727cb774a1fd.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-09-44-AM_png.rf.43dea56189faae13a5f026f3aea749f6.jpg,clubbing,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-022652_png.rf.178b2488d6524ac5997ad61687fdaad1.jpg,Onychogryphosis,Blue Finger,False
+train/pitting/164_JPG.rf.23a3a9830c0cd70cdf0d2dd57716bf17.jpg,pitting,Onychogryphosis,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-47-44-AM_png.rf.a25e2f94c25bb1fe6ecae95e22300934.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-020017_png.rf.1d9afde373541b445f0fee1585ac50a1.jpg,Onychogryphosis,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-19-at-1-59-07-AM_png.rf.0b7a3d068048a50f69ac4fec416a768c.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-56-30-AM_png.rf.10eeab93960298c89432e2b5f9c7706b.jpg,clubbing,Blue Finger,False
+train/Healthy_Nail/h14_png.rf.2e14dbbd69dfe15e888521fd5a4a9f5f.jpg,Healthy_Nail,Acral Lentiginous Melanoma,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-33-50-AM_png.rf.70d02f62e38d5f016d4ac35b22f6fded.jpg,clubbing,Blue Finger,False
+validation/blue_finger/Screen-Shot-2021-10-15-at-10-40-07-AM_png.rf.ac1bd481a7768d536d4b898885ff708f.jpg,blue_finger,Acral Lentiginous Melanoma,False
+train/clubbing/Screen-Shot-2021-11-22-at-10-07-58-AM_png.rf.1ea9cea6aaa909f56894eb05f0dd0520.jpg,clubbing,Acral Lentiginous Melanoma,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-01-41-PM_png.rf.9db9fb4e806cc607b53d538a9e84904b.jpg,blue_finger,Acral Lentiginous Melanoma,False
+validation/blue_finger/Screen-Shot-2021-10-15-at-10-44-24-AM_png.rf.0fc15e7d1ca7e1dd1009010d21c4b025.jpg,blue_finger,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-10-08-34-AM_png.rf.a12c3f2112961f9dce6ef7a8b7bc37c6.jpg,clubbing,Blue Finger,False
+train/clubbing/Screen-Shot-2021-10-26-at-12-11-37-PM_png.rf.a94d9bb0cc517ee0e62d874dd63774d3.jpg,clubbing,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-00-54-PM_png.rf.a9f4c2c631cf6d779e67e41b06b78d9c.jpg,Acral_Lentiginous_Melanoma,Clubbing,False
+train/pitting/133_JPG.rf.926bfbd8694399db8bca576b390f7024.jpg,pitting,Healthy Nail,False
+train/Healthy_Nail/h255_png.rf.bb2f41470ed0423b54e19a94711d27fd.jpg,Healthy_Nail,Healthy Nail,True
+train/pitting/160_JPG.rf.5e215e7d14e1e139300f032cb107c6d6.jpg,pitting,Onychogryphosis,False
+train/Healthy_Nail/h96_png.rf.4c9214d277495117ddd887e99a368924.jpg,Healthy_Nail,Healthy Nail,True
+train/Onychogryphosis/Screenshot-2021-11-19-004507_png.rf.9ba13e365ce66d8317b08a9439b2cbd9.jpg,Onychogryphosis,Onychogryphosis,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-26-51-PM_png.rf.f2a1dc94e4efbe6ee13c9f6562740cea.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/blue_finger/Screen-Shot-2021-11-22-at-8-56-36-PM_png.rf.b95298004c99cf60a837116cc391655e.jpg,blue_finger,Blue Finger,True
+train/pitting/266_JPG.rf.26d421fddbf545f4c907e34f5d98496a.jpg,pitting,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-022953_png.rf.b6dd9f6729fc51975af8121411d4b295.jpg,Onychogryphosis,Onychogryphosis,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-20-37-PM_png.rf.75d6a3841153a21b924bd1002ce46b84.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/Healthy_Nail/h198_png.rf.c5b93f9355e168321af43179bc94f9d0.jpg,Healthy_Nail,Healthy Nail,True
+train/Onychogryphosis/Screenshot-2021-11-21-210302_png.rf.083a4c7c66f7d4224c30f0cc8db7a64f.jpg,Onychogryphosis,Onychogryphosis,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-7-49-46-PM_png.rf.38fa6498f1f7e7a89187f6528688b2ed.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/Onychogryphosis/Screenshot-2021-11-19-010627_png.rf.aad25ba8d29a2c54914ee69678c12ffe.jpg,Onychogryphosis,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-28-37-PM_png.rf.cf3208cad075d94041cd2b7de61e4fe1.jpg,Acral_Lentiginous_Melanoma,Onychogryphosis,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-08-45-PM_png.rf.2a5d5d4d49cfddefe728790eb13ae1fe.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/blue_finger/Screen-Shot-2021-11-22-at-10-05-18-PM_png.rf.3001a131b94fa69e07a045c4dea95aa8.jpg,blue_finger,Acral Lentiginous Melanoma,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-51-19-AM_png.rf.25d74652ee11dd550f3ee5ba77d6821e.jpg,clubbing,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-11-28-PM_png.rf.259aee05097adbda02130a8a87e0f485.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/clubbing/Screen-Shot-2021-11-22-at-9-12-59-AM_png.rf.980b52df007bddcd1cc58bdaa72f81b3.jpg,clubbing,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-7-53-45-PM_png.rf.97b10374ec8528d2bbc90dd613bb1840.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-19-021309_png.rf.3a42324585aa4ef80b266c50b38b4044.jpg,Onychogryphosis,Onychogryphosis,True
+train/clubbing/Screen-Shot-2021-11-22-at-10-09-20-AM_png.rf.7d91f1ab7b49fb9e8f5c9742c0c0f472.jpg,clubbing,Blue Finger,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-31-47-AM_png.rf.b7c22ba9c31492121179e908462e1618.jpg,clubbing,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-7-49-38-PM_png.rf.6303bede7c4640191595f5c50690d4f1.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/blue_finger/3537c880a6f711e688859b4b6be08695-Fig_3A_red-purple_discoloration_JPG.rf.61c1f59c35c9ae93a89c356b3d0786eb.jpg,blue_finger,Healthy Nail,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-06-53-PM_png.rf.301e227b232bf6691817ffc2ece5217f.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/Onychogryphosis/Screenshot-2021-11-21-210328_png.rf.2b9b916928a8bfc387b0143d90f13351.jpg,Onychogryphosis,Healthy Nail,False
+train/pitting/11_png.rf.3acafe927a60a1c1c05ac7b115c19b5b.jpg,pitting,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-20-40-AM_png.rf.5f49f597224d48cb3524843818cb0400.jpg,clubbing,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-9-22-07-PM_png.rf.a1d378a55d47c364fc0a76bb561ec87c.jpg,blue_finger,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-02-29-PM_png.rf.b395747583bcccc59638dfd47b0bfebb.jpg,blue_finger,Blue Finger,True
+train/blue_finger/Screen-Shot-2021-11-22-at-8-56-36-PM_png.rf.26fb550fbb52755e0121d2582b8da075.jpg,blue_finger,Blue Finger,True
+validation/Acral_Lentiginous_Melanoma/RB-Tiny-Red-Lines_jpg.rf.2b83f979a518747791c04cb591535176.jpg,Acral_Lentiginous_Melanoma,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-26-51-PM_png.rf.75e4c32b6916367e7a8b8a21735b1cc6.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+train/clubbing/Screen-Shot-2021-10-26-at-12-17-59-PM_png.rf.c4c4b26fdf8448fdcdde8f0b0045ea47.jpg,clubbing,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-4-50-45-PM_png.rf.09f6901091920ba4e757969e9a61a283.jpg,blue_finger,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-10-26-at-12-19-15-PM_png.rf.62e09b6dcfbbc7f6bfcce82396256d22.jpg,clubbing,Blue Finger,False
+train/Healthy_Nail/h46_png.rf.141839ec8f4de29255c1a25e61eb4ef6.jpg,Healthy_Nail,Pitting,False
+validation/pitting/108_JPG.rf.40d1720769393f88f2f33a1551a3e2f1.jpg,pitting,Blue Finger,False
+train/pitting/241_JPG.rf.01131a383281b2d3a43e1f1b3946ac68.jpg,pitting,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-21-234843_png.rf.6685c17dfb580d66762259b42f98df4a.jpg,Onychogryphosis,Onychogryphosis,True
+train/blue_finger/Screen-Shot-2021-11-22-at-5-21-20-PM_png.rf.2b7b4897930f3d239886649a6bb64e86.jpg,blue_finger,Healthy Nail,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-17-11-AM_png.rf.5edcff45f6e1e600c8a2a3ed03071211.jpg,clubbing,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-004044_png.rf.a980597f1cef7522d19aa3867f8adce7.jpg,Onychogryphosis,Onychogryphosis,True
+train/Healthy_Nail/h188_png.rf.fef821d12b34074953ae66f15eea9bd1.jpg,Healthy_Nail,Healthy Nail,True
+train/pitting/124_JPG.rf.9dfea669f5725b6bf16266aa68de98f0.jpg,pitting,Blue Finger,False
+train/clubbing/Screen-Shot-2021-11-22-at-8-20-40-AM_png.rf.1e74f582b04bb9e2de86db913584fb1d.jpg,clubbing,Onychogryphosis,False
+train/pitting/75_JPG.rf.b5e87b1560658eabeef4ae46db975199.jpg,pitting,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-8-14-15-PM_png.rf.f3eaacf8f1ccfc85715030c4e45c1d7d.jpg,blue_finger,Healthy Nail,False
+train/pitting/116_JPG.rf.09b6228a6798c4faafb6a84c783ccfa9.jpg,pitting,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-011220_png.rf.306de9f567dc99bae011e71d67d4df21.jpg,Onychogryphosis,Onychogryphosis,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-8-36-28-PM_png.rf.d78507f439cd6f9f6acabb848b8a0ea8.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/pitting/53_JPG.rf.ffd7ef85d81866daa66f9e2975221f58.jpg,pitting,Blue Finger,False
+train/blue_finger/Screen-Shot-2021-10-15-at-10-39-37-AM_png.rf.a5656d52ec986465d46d9c237e9491fb.jpg,blue_finger,Acral Lentiginous Melanoma,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-23-35-AM_png.rf.b4e123247f20bab01586da5026bf4c6b.jpg,clubbing,Clubbing,True
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-14-19-PM_png.rf.480dc024039f5b0d5920f638b6260513.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/pitting/273_JPG.rf.9c5a81574acc80fd7cce0549f7a0dfe2.jpg,pitting,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-21-174511_png.rf.c773854c9171450d768eb66812071b02.jpg,Onychogryphosis,Onychogryphosis,True
+train/pitting/283_JPG.rf.b0228bf44a39c838aeadc1ecbe0bc177.jpg,pitting,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-9-15-03-PM_png.rf.0ca2b665877c5ea8efe18dd32b984fb0.jpg,blue_finger,Acral Lentiginous Melanoma,False
+train/pitting/21_JPG.rf.0d8da1c0a488e4f659d4a200c6b815c5.jpg,pitting,Healthy Nail,False
+train/Healthy_Nail/h79_png.rf.12e27c25eb06da801e6eb883f678e13f.jpg,Healthy_Nail,Acral Lentiginous Melanoma,False
+train/Healthy_Nail/h156_png.rf.16a36faf90963d495bf9253a70dcdb06.jpg,Healthy_Nail,Healthy Nail,True
+train/pitting/32_JPG.rf.114ba82648617c3c660c156c86c27411.jpg,pitting,Healthy Nail,False
+train/Onychogryphosis/Screenshot-2021-11-19-030345_png.rf.d57769925233cbc2868b00ac6fac6a61.jpg,Onychogryphosis,Onychogryphosis,True
+train/pitting/209_JPG.rf.55565a335358f438ed25a37cc3bd83a0.jpg,pitting,Blue Finger,False
+train/clubbing/Screen-Shot-2021-11-22-at-9-37-42-AM_png.rf.939c9f662a208dc97e5a9f08ad13de4b.jpg,clubbing,Clubbing,True
+train/clubbing/Screen-Shot-2021-11-22-at-9-51-19-AM_png.rf.3582c1a69fb0c9d647ae4e0ae48801c7.jpg,clubbing,Blue Finger,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-16-at-7-00-57-PM_png.rf.ac7e0f8660912b0ad7d1e99ee16451f4.jpg,Acral_Lentiginous_Melanoma,Healthy Nail,False
+train/blue_finger/Screen-Shot-2021-11-22-at-5-09-59-PM_png.rf.3734ea96fa04a2f97710416b20f0691e.jpg,blue_finger,Acral Lentiginous Melanoma,False
+train/Acral_Lentiginous_Melanoma/Screen-Shot-2021-11-20-at-10-38-08-PM_png.rf.f03d160f73a05222c75058f62b9c9445.jpg,Acral_Lentiginous_Melanoma,Acral Lentiginous Melanoma,True
+validation/clubbing/Screen-Shot-2021-10-26-at-12-10-57-PM_png.rf.0873270d15ef63fa42d0840d1b0e585f.jpg,clubbing,Blue Finger,False

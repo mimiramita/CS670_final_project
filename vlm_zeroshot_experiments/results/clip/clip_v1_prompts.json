@@ -1,0 +1,12 @@
+{
+    "model": "openai/clip-vit-base-patch32",
+    "version": "v1_simple",
+    "prompts": {
+        "Acral Lentiginous Melanoma": "A clinical photograph of acral lentiginous melanoma.",
+        "Healthy Nail": "A clinical photograph of healthy nail.",
+        "Onychogryphosis": "A clinical photograph of onychogryphosis.",
+        "Blue Finger": "A clinical photograph of blue finger.",
+        "Clubbing": "A clinical photograph of clubbing.",
+        "Pitting": "A clinical photograph of pitting."
+    }
+}

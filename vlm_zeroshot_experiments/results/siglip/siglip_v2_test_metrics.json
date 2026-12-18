@@ -1,0 +1,26 @@
+{
+    "model": "google/siglip-base-patch16-224",
+    "method": "zero-shot",
+    "prompt_version": "v2",
+    "split": "test",
+    "num_images": 576,
+    "accuracy": 0.2725694444444444,
+    "macro_f1": 0.2505763565065955,
+    "class_names": [
+        "Acral Lentiginous Melanoma",
+        "Healthy Nail",
+        "Onychogryphosis",
+        "Blue Finger",
+        "Clubbing",
+        "Pitting"
+    ],
+    "prompts": [
+        "A clinical photograph of a fingernail with a dark brown or black pigmented streak beneath the nail.",
+        "A clinical photograph of a healthy fingernail with a smooth, normal pink nail plate.",
+        "A clinical photograph of an extremely thickened, curved, yellowish, claw-like nail.",
+        "A clinical photograph of a finger with bluish or purplish discoloration of the skin and nail.",
+        "A clinical photograph of fingernail clubbing, showing enlarged fingertips and increased nail curvature.",
+        "A clinical photograph of a fingernail with multiple small pits or depressions on the nail surface."
+    ],
+    "batch_size": 16
+}
